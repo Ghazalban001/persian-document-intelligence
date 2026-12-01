@@ -1,4 +1,4 @@
-
+import json
 from pathlib import Path
 def load_txt(file_path):
     file_path = Path(file_path)
@@ -14,4 +14,5 @@ def load_txt(file_path):
         })
     return records
 result=load_txt("corpus/doc_02.txt")
-print(result)
+with open("output/doc_02.json", "w", encoding="utf-8") as f:
+    json.dump(result, f, ensure_ascii=False, indent=4)
