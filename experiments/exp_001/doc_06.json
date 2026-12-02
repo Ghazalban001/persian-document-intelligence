@@ -1,0 +1,64 @@
+{
+    "source_file": "doc_06.pdf",
+    "annotation_method": "manual_visual_inspection",
+    "review_status": "in_progress",
+    "facts": [
+        {
+            "fact_id": "doc_06_f001",
+            "page_number": 1,
+            "field_type": "organization_name",
+            "original_value": "شرکت پخش دارویی اکسیر",
+            "normalized_value": "شرکت پخش دارویی اکسیر",
+            "entity_ref": "doc_06_org_001",
+            "source_location": "page:1,heading",
+            "source_text": "شرکت پخش دارویی اکسیر",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_06_f002",
+            "page_number": 1,
+            "field_type": "person_name",
+            "original_value": "محمدمهدی رمضانی پور",
+            "normalized_value": "محمدمهدی رمضانی پور",
+            "entity_ref": "doc_06_person_001",
+            "source_location": "page:1,table:1,data_row:1,column:1",
+            "source_text": "محمدمهدی رمضانی پور",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_06_f003",
+            "page_number": 1,
+            "field_type": "relationship",
+            "original_value": "مدیرعامل",
+            "normalized_value": "مدیرعامل",
+            "entity_ref": "doc_06_person_001",
+            "related_entity_ref": "doc_06_org_001",
+            "source_location": "page:1,heading,table:1,data_row:1,column:1",
+            "source_text": "نام مدیرعامل",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_06_f004",
+            "page_number": 1,
+            "field_type": "national_code",
+            "original_value": "0010104623",
+            "normalized_value": "0010104623",
+            "entity_ref": "doc_06_person_001",
+            "source_location": "page:1,table:1,data_row:1,column:2",
+            "source_text": "0010104623",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_06_f005",
+            "page_number": 1,
+            "field_type": "meeting_date",
+            "original_value": "1403/10/22",
+            "normalized_value": "1403-10-22",
+            "calendar": "jalali",
+            "entity_ref": "doc_06_org_001",
+            "source_location": "page:1,paragraph_before_table",
+            "source_text": "مورخ 1403/10/22",
+            "status": "verified"
+        }
+    ]
+}
