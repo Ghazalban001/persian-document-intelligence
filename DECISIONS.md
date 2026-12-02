@@ -135,3 +135,74 @@ Initial pypdf extraction returned text for 9 of 10 PDFs. Several outputs had rev
 - Evaluate a hybrid PDF extraction strategy with OCR fallback for scanned or unreliable text.
 - Validate extraction against the original documents before using it for entity and relationship extraction.
 - OCR quality, full-page coverage, and table reconstruction have not yet been validated.
+
+## 11 — Arabic Script Ratio Validation
+
+**Date:** 2026-12-02  
+**Status:** Validated within the tested scope.
+
+- **Problem:** The original character-based ratio underestimated Arabic-script letters in seven PDF pages.
+- **Options:** Manual character lists, Unicode normalization, and Unicode script classification.
+- **Decision:** Use NFKC and Unicode Script=Arabic for feature calculation. Exclude Tatweel and non-letter characters. Preserve raw extracted text.
+- **Evidence:** The original function passed 13/15 controlled tests, while the revised function passed 15/15. Validation on 10 PDFs containing 11 pages produced ratios between 98% and 100% for all pages with extractable text.
+- **Limitation:** A high Arabic-script ratio does not establish language identity, correct word order, or semantic accuracy.
+- **Next step:** Validate additional page features independently before implementing the extraction decision engine.
+
+## 11 — Arabic Script Ratio Validation
+
+**Date:** 2026-12-02  
+**Status:** Validated within the tested scope.
+
+- **Problem:** The original character-based ratio underestimated Arabic-script letters in seven PDF pages.
+- **Decision:** Replace the manual character list with Unicode script classification and apply NFKC only to an analysis copy. Exclude Tatweel and non-letter characters.
+- **Evidence:** The original function passed 13/15 controlled tests; the revised function passed 15/15. All 20 permanent analyzer tests and all 28 project tests passed.
+- **Corpus validation:** Evaluated 10 PDFs containing 11 pages. Pages with extractable text produced Arabic-script ratios between 98% and 100%.
+- **Limitation:** A high Arabic-script ratio does not guarantee correct word order, readability, or semantic accuracy.
+- **Next step:** Independently validate additional page features before implementing the decision engine.
+
+## 2026-12-02 — Persian PDF Extraction Experiments
+
+### Problems, Experiments, and Findings
+
+| Problem | Experiment / Solution | Result |
+|---|---|---|
+| Tesseract was not recognized | Installed Tesseract and configured Windows PATH | Resolved |
+| Persian OCR was unavailable | Installed `fas.traineddata` | Persian language recognized |
+| Python required access to OCR | Installed `pytesseract` and Pillow | Connection verified |
+| Deprecated `fitz` import | Migrated the PDF analyzer to `pymupdf` | Warning resolved in the analyzer |
+| Low Arabic-script character ratios | Revised character detection and applied NFKC normalization | Ratios improved; semantic accuracy remains unverified |
+| Incorrect Persian reading order | Compared `sort=False` and `sort=True` | Automatic sorting fragmented words in the evaluated page |
+| Missing text in scanned PDFs | Applied Tesseract OCR at 300 DPI | Recovered text from `doc_08.pdf`, with recognition errors |
+| Missing numerical information in OCR | Compared PSM 3 and PSM 11 | PSM 3 performed better on `doc_04.pdf` |
+| Conflicting extraction results | Compared native extraction and OCR across 11 pages | Both methods showed complementary strengths and limitations |
+
+### Evidence
+
+- `doc_04.pdf`: Native extraction preserved numerical values but reversed Persian word order. OCR improved readability but omitted numerical information.
+- `doc_06.pdf` and `doc_16.pdf`: CEO details appeared in native extraction but were missing from OCR output.
+- `doc_08.pdf`: Native extraction returned no text; OCR recovered readable content with errors.
+- `doc_15.pdf`, page 2: Native and OCR outputs showed a tenfold discrepancy in reported capital amounts, requiring source verification.
+
+### Engineering Decision
+
+- Preserve native and OCR outputs separately with document-level and page-level provenance.
+- Keep raw text unchanged and normalize separate copies.
+- Defer complex quality scoring, arbitrary thresholds, and reading-order metrics until their value is demonstrated.
+- Prefer a simple, evidence-based extraction pipeline over unnecessary architectural complexity.
+- Flag conflicting or invalid values instead of silently correcting them.
+
+### Reproducibility
+
+- Tesseract: 5.5.3.20260724
+- pytesseract: 0.3.13
+- Pillow: 13.0.0
+- PyMuPDF reported version: 2.2
+- OCR language: `fas`
+- Resolution: 300 DPI
+- Evaluated corpus: 10 PDF documents, 11 pages
+
+### Verification and Limitations
+
+AI-assisted findings were checked against actual extraction outputs. The original page of `doc_04.pdf` was visually inspected. Other documents require further source-level verification before extracted values can be treated as confirmed.
+
+The final PDF extraction strategy remains provisional.
