@@ -3,7 +3,7 @@ from pathlib import Path
 from docx import Document
 from docx.text.paragraph import Paragraph
 from docx.table import Table
-
+from bs4 import BeautifulSoup
 
 def load_txt(file_path):
 
@@ -91,6 +91,46 @@ def load_docx(file_path):
     return records
 
 
+def load_html(file_path):
+
+    # Convert to a path object
+    file_path = Path(file_path)
+
+    # Read the file content
+    content = file_path.read_bytes()
+
+    # Parse the HTML content
+    soup = BeautifulSoup(content, "html.parser")
+
+    records = []
+
+    # Iterate through tables
+    for table_number, table in enumerate(soup.find_all("table"), start=1):
+
+        # Iterate through table rows
+        for row_number, row in enumerate(table.find_all("tr"), start=1):
+
+            # Extract cell texts
+            cells = [
+                cell.get_text(" ", strip=True)
+                for cell in row.find_all(["td", "th"], recursive=False)
+            ]
+
+            # Skip empty rows
+            if not any(cells):
+                continue
+
+            text = " | ".join(cells)
+
+            # Store the row and its source
+            records.append({
+                "source_file": file_path.name,
+                "source_location": f"table:{table_number},row:{row_number}",
+                "source_text": text
+            })
+
+    return records
+
 if __name__ == "__main__":
 
     # Iterate through all TXT files
@@ -117,3 +157,17 @@ if __name__ == "__main__":
 
     # Display the processing result
     print("doc_01.docx", len(records))
+
+
+
+    # Process HTML files with XLS extension
+    for file_path in sorted(Path("corpus").glob("*.xls")):
+
+        records = load_html(file_path)
+
+        output_path = Path("output") / (file_path.stem + ".json")
+
+        with open(output_path, "w", encoding="utf-8") as f:
+            json.dump(records, f, ensure_ascii=False, indent=4)
+
+        print(file_path.name, len(records))

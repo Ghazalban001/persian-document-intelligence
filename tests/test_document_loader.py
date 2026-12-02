@@ -1,6 +1,6 @@
 import pytest
 from docx import Document
-from src.document_loader import load_txt, load_docx
+from src.document_loader import load_txt, load_docx, load_html
 
 
 def test_load_txt(tmp_path):
@@ -137,3 +137,40 @@ def test_load_docx_content_order(tmp_path):
     assert records[0]["source_text"] == "پاراگراف اول"
     assert records[1]["source_text"] == "جدول اول"
     assert records[2]["source_text"] == "پاراگراف دوم"
+
+
+def test_load_html(tmp_path):
+
+    # Create a sample HTML file
+    file_path = tmp_path / "sample.xls"
+
+    content = """
+    <table>
+        <tr>
+            <th>نام شرکت</th>
+            <th>سرمایه</th>
+        </tr>
+        <tr>
+            <td>شرکت نمونه</td>
+            <td>5000000</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+    """
+
+    file_path.write_text(content, encoding="utf-8")
+
+    # Load the HTML records
+    records = load_html(file_path)
+
+    # Check the extracted records
+    assert len(records) == 2
+
+    assert records[0]["source_file"] == "sample.xls"
+
+    assert records[1]["source_location"] == "table:1,row:2"
+
+    assert records[1]["source_text"] == "شرکت نمونه | 5000000"
