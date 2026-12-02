@@ -288,3 +288,59 @@ accuracy over visual readability.
 
 - experiments/exp_001/doc_08.json
 - experiments/exp_001/doc_08_evaluation.md
+
+## 2026-12-02 — EXP-001: Final Findings
+
+**Status:** Completed within the selected evaluation scope.
+
+### Objective
+
+Evaluate information preservation in native PDF
+extraction and OCR against manually verified facts.
+
+### Evidence
+
+- Documents evaluated: doc_04, doc_06, doc_08, doc_15.
+- Pages evaluated: 5.
+- Selected reference facts: 52.
+- Native extraction preserved many numeric values
+  but introduced Persian reading-order problems.
+- OCR recovered information from scanned documents
+  but omitted identities and corrupted financial values.
+- Cross-field checks exposed numeric inconsistencies
+  in doc_08 and doc_15.
+
+### Engineering Decisions
+
+- Reject native-only extraction for the entire corpus.
+- Reject unconditional replacement of native text with OCR.
+- Preserve raw extraction outputs and provenance.
+- Consider native extraction with OCR fallback
+  as the simplest baseline candidate.
+- Consider financial cross-field validation.
+- Defer adaptive scoring and complex image processing
+  until their necessity is demonstrated.
+
+### Limitations
+
+- The selected documents are not representative
+  of the entire corpus.
+- Value preservation does not guarantee correct
+  table associations or relationship extraction.
+- Evaluation metrics differ across documents.
+- No corpus-wide accuracy score is claimed.
+- Automated information extraction remains unevaluated.
+- Final PDF extraction architecture remains undecided.
+
+### Next Step
+
+Evaluate whether a minimal native reading-order
+correction can improve information extraction
+without corrupting previously correct values.
+
+### References
+
+- experiments/exp_001/doc_04_evaluation.md
+- experiments/exp_001/doc_06_evaluation.md
+- experiments/exp_001/doc_08_evaluation.md
+- experiments/exp_001/doc_15_evaluation.md
