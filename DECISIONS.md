@@ -246,3 +246,45 @@ accuracy over visual readability.
 
 - experiments/exp_001/doc_04.json
 - experiments/exp_001/doc_04_evaluation.md
+
+
+## 2026-12-02 — EXP-001: doc_08 Extraction Evaluation
+
+**Status:** Validated on selected facts from doc_08.
+
+### Findings
+
+- Native extraction returned no text.
+- OCR recovered 12 of 16 reference values correctly.
+- OCR preserved company identifiers and capital amounts.
+- OCR introduced errors in dates and share count.
+- Cross-field validation detected a financial inconsistency.
+
+### Evidence
+
+- Native value exact match: 0/16 (0%).
+- OCR value exact match: 12/16 (75%).
+- Organization names: 3/3.
+- Identifiers and registration number: 2/2.
+- Dates: 3/6.
+- Financial and share-related numeric values: 4/5.
+
+### Engineering Decision
+
+- Consider OCR fallback for pages without extractable text.
+- Validate dates and numeric values before SQL insertion.
+- Consider cross-field validation for related financial values.
+- Flag inconsistent values instead of automatically correcting them.
+- Preserve raw extraction outputs and provenance.
+
+### Limitations
+
+- Results apply only to selected facts in doc_08.
+- Mathematical consistency does not guarantee factual accuracy.
+- Automated information extraction remains unevaluated.
+- Final PDF extraction architecture remains undecided.
+
+### References
+
+- experiments/exp_001/doc_08.json
+- experiments/exp_001/doc_08_evaluation.md
