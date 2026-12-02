@@ -4,6 +4,8 @@ from docx import Document
 from docx.text.paragraph import Paragraph
 from docx.table import Table
 from bs4 import BeautifulSoup
+from pypdf import PdfReader
+
 
 def load_txt(file_path):
 
@@ -131,6 +133,37 @@ def load_html(file_path):
 
     return records
 
+
+def load_pdf(file_path):
+
+    # Convert to a path object
+    file_path = Path(file_path)
+
+    # Open the PDF document
+    reader = PdfReader(file_path)
+
+    # Initialize the records list
+    records = []
+
+    # Iterate through PDF pages
+    for page_number, page in enumerate(reader.pages, start=1):
+
+        # Extract page text
+        text = page.extract_text() or ""
+
+        # Skip empty pages
+        if not text.strip():
+            continue
+
+        # Store page text and its source
+        records.append({
+            "source_file": file_path.name,
+            "source_location": f"page:{page_number}",
+            "source_text": text
+        })
+
+    return records
+
 if __name__ == "__main__":
 
     # Iterate through all TXT files
@@ -171,3 +204,15 @@ if __name__ == "__main__":
             json.dump(records, f, ensure_ascii=False, indent=4)
 
         print(file_path.name, len(records))
+
+    # Iterate through all PDF files
+    for file_path in sorted(Path("corpus").glob("*.pdf")):
+
+        # Load the PDF records
+        records = load_pdf(file_path)
+
+        print(file_path.name, len(records))
+
+        # Preview extracted text
+        if records:
+            print(records[0]["source_text"][:500])

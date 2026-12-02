@@ -2,3 +2,4 @@ PyMuPDF
 python-docx
 beautifulsoup4
 pytest
+pypdf
