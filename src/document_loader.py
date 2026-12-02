@@ -1,70 +1,92 @@
 import json
 from pathlib import Path
 from docx import Document
+from docx.text.paragraph import Paragraph
+from docx.table import Table
+
 
 def load_txt(file_path):
 
     # Convert to a Path object
     file_path = Path(file_path)
+
     # Read the text file
     text = file_path.read_text(encoding="utf-8-sig")
+
     # Initialize the records list
     records = []
+
     # Iterate through each line
     for line_number, line in enumerate(text.splitlines(), start=1):
+
         # Skip empty lines
         if not line.strip():
             continue
-        # Store paragraph text and its source
+
+        # Store the text and its source
         records.append({
             "source_file": file_path.name,
             "source_location": line_number,
             "source_text": line
         })
+
     return records
+
 def load_docx(file_path):
-    #convert to a path object
-    file_path=Path(file_path)
-    #open the word document
-    document=Document(file_path)
+
+    # Convert to a Path object
+    file_path = Path(file_path)
+
+    # Open the Word document
+    document = Document(file_path)
+
     # Initialize the records list
-    records=[]
-    for paragraph_number, paragraph in enumerate(document.paragraphs,start=1):
-        text=paragraph.text
-        if not text.strip():
-            continue
-        #Store paraghraph text and its source
-        records.append({
-            "source_file":file_path.name,
-            "source_location":f"paragraph:{paragraph_number}",
-            "source_text":text
+    records = []
 
-        })
-    # Iterate through tables
-    for table_number, table in enumerate(document.tables, start=1):
+    # Initialize source counters
+    paragraph_number = 0
+    table_number = 0
 
-        # Iterate through table rows
-        for row_number, row in enumerate(table.rows, start=1):
+    # Iterate through content in document order
+    for block in document.iter_inner_content():
 
-            # Extract text from each cell
-            cells = []
+        # Process paragraphs
+        if isinstance(block, Paragraph):
 
-            for cell in row.cells:
-                cells.append(cell.text)
+            paragraph_number += 1
+            text = block.text
 
-            # Join cell texts
-            text = " | ".join(cells)
-
-            # Skip empty rows
-            if not any(cell.strip() for cell in cells):
+            if not text.strip():
                 continue
 
-            # Store the row and its source
             records.append({
                 "source_file": file_path.name,
-                "source_location": f"table:{table_number},row:{row_number}",
+                "source_location": f"paragraph:{paragraph_number}",
                 "source_text": text
             })
+
+        # Process tables
+        elif isinstance(block, Table):
+
+            table_number += 1
+
+            for row_number, row in enumerate(block.rows, start=1):
+
+                cells = []
+
+                for cell in row.cells:
+                    cells.append(cell.text)
+
+                if not any(cell.strip() for cell in cells):
+                    continue
+
+                text = " | ".join(cells)
+
+                records.append({
+                    "source_file": file_path.name,
+                    "source_location": f"table:{table_number},row:{row_number}",
+                    "source_text": text
+                })
 
     return records
 
