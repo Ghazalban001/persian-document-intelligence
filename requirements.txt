@@ -3,3 +3,6 @@ python-docx
 beautifulsoup4
 pytest
 pypdf
+regex==2026.11.30
+pytesseract==0.3.13
+Pillow==13.0.0
