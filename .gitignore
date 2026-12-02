@@ -24,3 +24,6 @@ venv/
 
 # Windows system files
 Thumbs.db
+
+# Code Runner temporary file
+tempCodeRunnerFile.py
