@@ -1,0 +1,102 @@
+{
+    "source_file": "doc_04.pdf",
+    "annotation_method": "manual_visual_inspection",
+    "review_status": "in_progress",
+    "facts": [
+        {
+            "fact_id": "doc_04_f001",
+            "page_number": 1,
+            "field_type": "organization_name",
+            "original_value": "شرکت گروه پتروشیمی تابان فردا",
+            "normalized_value": "شرکت گروه پتروشیمی تابان فردا",
+            "entity_ref": "doc_04_org_001",
+            "source_location": "page:1,header,row:1,right",
+            "source_text": "شرکت گروه پتروشیمی تابان فردا",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f002",
+            "page_number": 1,
+            "field_type": "organization_name",
+            "original_value": "شرکت پترو پالایش کنگان",
+            "normalized_value": "شرکت پترو پالایش کنگان",
+            "entity_ref": "doc_04_org_002",
+            "source_location": "page:1,change_description",
+            "source_text": "شرکت پترو پالایش کنگان",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f003",
+            "page_number": 1,
+            "field_type": "organization_name",
+            "original_value": "شرکت ملی نفت کش ایران",
+            "normalized_value": "شرکت ملی نفت کش ایران",
+            "entity_ref": "doc_04_org_003",
+            "source_location": "page:1,change_description",
+            "source_text": "شرکت ملی نفت کش ایران",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f004",
+            "page_number": 1,
+            "field_type": "registered_capital",
+            "original_value": "۳۰۰۰۰۰۰۰۰",
+            "normalized_value": 300000000,
+            "currency": null,
+            "scale": null,
+            "entity_ref": "doc_04_org_001",
+            "source_location": "page:1,header,row:1,left",
+            "source_text": "سرمایه ثبت شده: ۳۰۰۰۰۰۰۰۰",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f005",
+            "page_number": 1,
+            "field_type": "unregistered_capital",
+            "original_value": "۰",
+            "normalized_value": 0,
+            "currency": null,
+            "scale": null,
+            "entity_ref": "doc_04_org_001",
+            "source_location": "page:1,header,row:2,left",
+            "source_text": "سرمایه ثبت نشده: ۰",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f006",
+            "page_number": 1,
+            "field_type": "fiscal_year_end",
+            "original_value": "۱۴۰۶/۰۲/۳۱",
+            "normalized_value": "1406-02-31",
+            "calendar": "jalali",
+            "entity_ref": "doc_04_org_001",
+            "source_location": "page:1,header,row:4,right",
+            "source_text": "سال مالی منتهی به: ۱۴۰۶/۰۲/۳۱",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f007",
+            "page_number": 1,
+            "field_type": "change_date",
+            "original_value": "۱۴۰۵/۰۸/۲۴",
+            "normalized_value": "1405-08-24",
+            "calendar": "jalali",
+            "entity_ref": "doc_04_org_001",
+            "source_location": "page:1,change_date",
+            "source_text": "تاریخ تغییرات ۱۴۰۵/۰۸/۲۴",
+            "status": "verified"
+        },
+        {
+            "fact_id": "doc_04_f008",
+            "page_number": 1,
+            "field_type": "previous_notice_date",
+            "original_value": "۱۴۰۵/۰۸/۱۸",
+            "normalized_value": "1405-08-18",
+            "calendar": "jalali",
+            "entity_ref": "doc_04_org_001",
+            "source_location": "page:1,previous_notice_date",
+            "source_text": "تاریخ اطلاعیه قبلی ۱۴۰۵/۰۸/۱۸",
+            "status": "verified"
+        }
+    ]
+}

@@ -206,3 +206,43 @@ Initial pypdf extraction returned text for 9 of 10 PDFs. Several outputs had rev
 AI-assisted findings were checked against actual extraction outputs. The original page of `doc_04.pdf` was visually inspected. Other documents require further source-level verification before extracted values can be treated as confirmed.
 
 The final PDF extraction strategy remains provisional.
+
+## 2026-12-02 — EXP-001: doc_04 Extraction Evaluation
+
+**Status:** Validated on doc_04 only.
+
+### Findings and Engineering Implications
+
+| Finding | Engineering implication |
+|---|---|
+| Native extraction preserved numeric values and dates. | Retain native extraction to reduce data loss. |
+| Native extraction reversed Persian organization names. | Incorrect reading order may affect entity extraction and entity resolution. |
+| OCR improved the recognition of some organization names. | Consider OCR as a complementary extraction method. |
+| OCR lost financial values and corrupted some dates. | Unconditional replacement of native extraction with OCR is risky. |
+
+### Evidence
+
+- Native value exact match: 5/8 (62.5%).
+- OCR value exact match: 3/8 (37.5%).
+- Capital numeric values: Native 2/2, OCR 0/2.
+- Organization names: Native 0/3, OCR 2/3.
+- Dates: Native 3/3, OCR 1/3.
+
+### Engineering Decision
+
+Reject unconditional replacement of native extraction with OCR.
+
+Preserve raw extraction outputs and prioritize information
+accuracy over visual readability.
+
+### Limitations
+
+- Findings apply only to doc_04.pdf.
+- Currency and scale remain unspecified.
+- Financial relationships require further validation.
+- Final PDF extraction architecture remains undecided.
+
+### References
+
+- experiments/exp_001/doc_04.json
+- experiments/exp_001/doc_04_evaluation.md
