@@ -1,0 +1,31 @@
+[
+  {
+    "doc": "doc_17.pdf",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه کاردان",
+    "position": "header",
+    "symbol": "تامین)تکاردان",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_17.pdf",
+    "type": "date",
+    "text": "1403/09/19",
+    "position": "page:1",
+    "normalized": "1403/09/19"
+  },
+  {
+    "doc": "doc_17.pdf",
+    "type": "date",
+    "text": "1403/08/26",
+    "position": "page:1",
+    "normalized": "1403/08/26"
+  },
+  {
+    "doc": "doc_17.pdf",
+    "type": "date",
+    "text": "1403/11/01",
+    "position": "page:1",
+    "normalized": "1403/11/01"
+  }
+]

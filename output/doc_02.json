@@ -1,0 +1,116 @@
+[
+  {
+    "doc": "doc_02.txt",
+    "type": "organisation",
+    "text": "شرکت کارگزاری توسعه معاملات کیان",
+    "position": "header",
+    "national_id": "10101548510",
+    "registration_number": "111128",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "date",
+    "text": "31/01/1402",
+    "position": 3,
+    "normalized": "1402/01/31"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "date",
+    "text": "09/02/1402",
+    "position": 3,
+    "normalized": "1402/02/09"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "date",
+    "text": "21/08/1403",
+    "position": 3,
+    "normalized": "1403/08/21"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "person",
+    "text": "مونا حاجی علی اصغر",
+    "position": 3,
+    "national_code": "0066421888"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "relationship",
+    "text": "مونا حاجی علی اصغر -> مرتبط @ شرکت کارگزاری توسعه معاملات کیان",
+    "position": 3,
+    "person_name": "مونا حاجی علی اصغر",
+    "person_national_code": "0066421888",
+    "organisation_name": "شرکت کارگزاری توسعه معاملات کیان",
+    "date": "1402/01/31",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "organisation",
+    "text": "گروه مالی کیان (سهامی عام)",
+    "position": 3,
+    "national_id": "14005764521"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "person",
+    "text": "وآقای محمد رضا دم ثنا",
+    "position": 3,
+    "national_code": "0014330202"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "relationship",
+    "text": "وآقای محمد رضا دم ثنا -> مرتبط @ شرکت کارگزاری توسعه معاملات کیان",
+    "position": 3,
+    "person_name": "وآقای محمد رضا دم ثنا",
+    "person_national_code": "0014330202",
+    "organisation_name": "شرکت کارگزاری توسعه معاملات کیان",
+    "represented_organisation": "گروه مالی کیان (سهامی عام)",
+    "date": "1402/01/31",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "organisation",
+    "text": "گروه مالی گسترش سرمایه کیان (سهامی خاص)",
+    "position": 3,
+    "national_id": "14004547890"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "person",
+    "text": "امیر وفایی",
+    "position": 3,
+    "national_code": "0381928160"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "relationship",
+    "text": "امیر وفایی -> مدیرعامل @ شرکت کارگزاری توسعه معاملات کیان",
+    "position": 3,
+    "person_name": "امیر وفایی",
+    "person_national_code": "0381928160",
+    "organisation_name": "شرکت کارگزاری توسعه معاملات کیان",
+    "represented_organisation": "گروه مالی گسترش سرمایه کیان (سهامی خاص)",
+    "role": "مدیرعامل",
+    "date": "1402/01/31",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "organisation",
+    "text": "سازمان بورس و اوراق بهادار",
+    "position": 3
+  },
+  {
+    "doc": "doc_02.txt",
+    "type": "date",
+    "text": "1402/03/08",
+    "position": 5,
+    "normalized": "1402/03/08"
+  }
+]

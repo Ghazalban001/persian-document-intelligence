@@ -1,0 +1,36 @@
+[
+  {
+    "doc": "doc_06.pdf",
+    "type": "organisation",
+    "text": "شرکت پخش دارویی اکسیر",
+    "position": "header",
+    "symbol": "پاکسیر)داکسیر",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_06.pdf",
+    "type": "date",
+    "text": "1403/10/22",
+    "position": "page:1",
+    "normalized": "1403/10/22"
+  },
+  {
+    "doc": "doc_06.pdf",
+    "type": "person",
+    "text": "محمدمهدی رمضانی پور",
+    "position": "page:1,table_row:2",
+    "national_code": "0010104623"
+  },
+  {
+    "doc": "doc_06.pdf",
+    "type": "relationship",
+    "text": "محمدمهدی رمضانی پور -> مدیرعامل @ شرکت پخش دارویی اکسیر",
+    "position": "page:1,table_row:2",
+    "person_name": "محمدمهدی رمضانی پور",
+    "person_national_code": "0010104623",
+    "organisation_name": "شرکت پخش دارویی اکسیر",
+    "role": "مدیرعامل",
+    "date": "1403/10/22",
+    "relationship_type": "person_organisation"
+  }
+]

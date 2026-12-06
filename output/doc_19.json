@@ -1,0 +1,129 @@
+[
+  {
+    "doc": "doc_19.txt",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه کاردان",
+    "position": "header",
+    "national_id": "14003835315",
+    "registration_number": "448271",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "date",
+    "text": "22/02/1398",
+    "position": 3,
+    "normalized": "1398/02/22"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "date",
+    "text": "19/11/98",
+    "position": 3,
+    "normalized": "1398/11/19"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "person",
+    "text": "منصور سلطانی",
+    "position": 3,
+    "national_code": "0035385121"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "relationship",
+    "text": "منصور سلطانی -> مرتبط @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "person_name": "منصور سلطانی",
+    "person_national_code": "0035385121",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "date": "1398/02/22",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "person",
+    "text": "مریم ابراهیمی",
+    "position": 3,
+    "national_code": "6178971966"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "relationship",
+    "text": "مریم ابراهیمی -> مرتبط @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "person_name": "مریم ابراهیمی",
+    "person_national_code": "6178971966",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "date": "1398/02/22",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "person",
+    "text": "بهرنگ اسدی",
+    "position": 3,
+    "national_code": "2392067600"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "relationship",
+    "text": "بهرنگ اسدی -> مرتبط @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "person_name": "بهرنگ اسدی",
+    "person_national_code": "2392067600",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "date": "1398/02/22",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "person",
+    "text": "کیومرث شریفی",
+    "position": 3,
+    "national_code": "2296950450"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "relationship",
+    "text": "کیومرث شریفی -> مرتبط @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "person_name": "کیومرث شریفی",
+    "person_national_code": "2296950450",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "date": "1398/02/22",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "person",
+    "text": "یوسف علی شریفی",
+    "position": 3,
+    "national_code": "6339359711"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "relationship",
+    "text": "یوسف علی شریفی -> مدیرعامل @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "person_name": "یوسف علی شریفی",
+    "person_national_code": "6339359711",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "role": "مدیرعامل",
+    "date": "1398/02/22",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "organisation",
+    "text": "سازمان بورس و اوراق بهادار",
+    "position": 3
+  },
+  {
+    "doc": "doc_19.txt",
+    "type": "date",
+    "text": "1399/01/06",
+    "position": 5,
+    "normalized": "1399/01/06"
+  }
+]

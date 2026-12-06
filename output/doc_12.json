@@ -1,0 +1,55 @@
+[
+  {
+    "doc": "doc_12.pdf",
+    "type": "organisation",
+    "text": "شرکت گروه پتروشیمی تابان فردا",
+    "position": "header",
+    "symbol": "تابان",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "date",
+    "text": "1406/02/31",
+    "position": "page:1",
+    "normalized": "1406/02/31"
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "date",
+    "text": "1405/08/24",
+    "position": "page:1",
+    "normalized": "1405/08/24"
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "date",
+    "text": "1405/08/24",
+    "position": "page:1",
+    "normalized": "1405/08/24"
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "organisation",
+    "text": "شرکت پترو پالایش کنگان",
+    "position": "page:1"
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "organisation",
+    "text": "شرکت ملی نفت کش ایران",
+    "position": "page:1"
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "organisation",
+    "text": "شرکت پترو پالایش کنگان",
+    "position": "page:1"
+  },
+  {
+    "doc": "doc_12.pdf",
+    "type": "organisation",
+    "text": "شرکت ملی نفت کش ایران",
+    "position": "page:1"
+  }
+]

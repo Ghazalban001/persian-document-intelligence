@@ -1,0 +1,81 @@
+[
+  {
+    "doc": "doc_18.txt",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه کاردان",
+    "position": "header",
+    "national_id": "14003835315",
+    "registration_number": "448271",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "date",
+    "text": "02/03/1398",
+    "position": 3,
+    "normalized": "1398/03/02"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "date",
+    "text": "16/04/98",
+    "position": 3,
+    "normalized": "1398/04/16"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "date",
+    "text": "29/12/1397",
+    "position": 3,
+    "normalized": "1397/12/29"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "organisation",
+    "text": "موسسه حسابرسی بیات رایان",
+    "position": 3,
+    "national_id": "10100168482"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "relationship",
+    "text": "موسسه حسابرسی بیات رایان -> بازرس اصلی @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "موسسه حسابرسی بیات رایان",
+    "role": "بازرس اصلی",
+    "date": "1398/03/02",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "organisation",
+    "text": "موسسه حسابرسی آزمون پرداز ایران مشهود",
+    "position": 3,
+    "national_id": "10861687625"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "relationship",
+    "text": "موسسه حسابرسی آزمون پرداز ایران مشهود -> بازرس علی البدل @ شرکت تامین سرمایه کاردان",
+    "position": 3,
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "موسسه حسابرسی آزمون پرداز ایران مشهود",
+    "role": "بازرس علی البدل",
+    "date": "1398/03/02",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "organisation",
+    "text": "سازمان بورس و اوراق بهادار",
+    "position": 3
+  },
+  {
+    "doc": "doc_18.txt",
+    "type": "date",
+    "text": "1399/01/06",
+    "position": 5,
+    "normalized": "1399/01/06"
+  }
+]

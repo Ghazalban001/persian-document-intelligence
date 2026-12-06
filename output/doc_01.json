@@ -1,0 +1,217 @@
+[
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت گروه پتروشیمی تابان فردا",
+    "position": "header",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت واسط مالی شهریور پنجم (با مسیولیت محدود)",
+    "position": "paragraph:11"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت واسط مالی شهریور پنجم (با مسیولیت محدود) -> ناشر @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:11",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت واسط مالی شهریور پنجم (با مسیولیت محدود)",
+    "role": "ناشر",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت صنایع پتروشیمی خلیج فارس (سهامی عام)",
+    "position": "table:1,row:2"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت صنایع پتروشیمی خلیج فارس (سهامی عام) -> سهام پایه اوراق @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "table:1,row:2",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت صنایع پتروشیمی خلیج فارس (سهامی عام)",
+    "role": "سهام پایه اوراق اجاره",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "amount",
+    "text": "3,840,245,776",
+    "position": "table:1,row:2",
+    "numeric_value": 3840245776,
+    "unit": "میلیون ریال/ریال/سهم"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "amount",
+    "text": "6،510",
+    "position": "table:1,row:2",
+    "numeric_value": 6510,
+    "unit": "میلیون ریال/ریال/سهم"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "amount",
+    "text": "25،000،000",
+    "position": "table:1,row:2",
+    "numeric_value": 25000000,
+    "unit": "میلیون ریال/ریال/سهم"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "amount",
+    "text": "25،000،000 میلیون ریال",
+    "position": "paragraph:15",
+    "numeric_value": 25000000,
+    "unit": "میلیون ریال"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "بانک تجارت (سهامی عام)",
+    "position": "paragraph:19"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "بانک تجارت (سهامی عام) -> ضامن @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:19",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "بانک تجارت (سهامی عام)",
+    "role": "ضامن",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "موسسه حسابرسی و خدمات مالی حافظ گام",
+    "position": "paragraph:20"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "موسسه حسابرسی و خدمات مالی حافظ گام -> حسابرس @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:20",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "موسسه حسابرسی و خدمات مالی حافظ گام",
+    "role": "حسابرس",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه کاردان (سهامی عام)",
+    "position": "paragraph:21"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت تامین سرمایه کاردان (سهامی عام) -> متعهد پذیره‌نویسی @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:21",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت تامین سرمایه کاردان (سهامی عام)",
+    "role": "متعهد پذیره‌نویسی",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان",
+    "position": "paragraph:21"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان -> متعهد پذیره‌نویسی @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:21",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان",
+    "role": "متعهد پذیره‌نویسی",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه سپهر (سهامی خاص)",
+    "position": "paragraph:21"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت تامین سرمایه سپهر (سهامی خاص) -> متعهد پذیره‌نویسی @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:21",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت تامین سرمایه سپهر (سهامی خاص)",
+    "role": "متعهد پذیره‌نویسی",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه کاردان (سهامی عام)",
+    "position": "paragraph:22"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت تامین سرمایه کاردان (سهامی عام) -> بازارگردان @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:22",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت تامین سرمایه کاردان (سهامی عام)",
+    "role": "بازارگردان",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه سپهر (سهامی خاص)",
+    "position": "paragraph:22"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت تامین سرمایه سپهر (سهامی خاص) -> بازارگردان @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:22",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت تامین سرمایه سپهر (سهامی خاص)",
+    "role": "بازارگردان",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت کارگزاری بانک تجارت (سهامی خاص)",
+    "position": "paragraph:23"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت کارگزاری بانک تجارت (سهامی خاص) -> عامل فروش @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:23",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت کارگزاری بانک تجارت (سهامی خاص)",
+    "role": "عامل فروش",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "organisation",
+    "text": "شرکت سپرده گذاری مرکزی اوراق بهادار و تسویه وجوه (سهامی عام)",
+    "position": "paragraph:24"
+  },
+  {
+    "doc": "doc_01.docx",
+    "type": "relationship",
+    "text": "شرکت سپرده گذاری مرکزی اوراق بهادار و تسویه وجوه (سهامی عام) -> عامل پرداخت @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "paragraph:24",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "related_organisation": "شرکت سپرده گذاری مرکزی اوراق بهادار و تسویه وجوه (سهامی عام)",
+    "role": "عامل پرداخت",
+    "relationship_type": "organisation_organisation"
+  }
+]

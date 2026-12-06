@@ -1,0 +1,62 @@
+[
+  {
+    "doc": "doc_11.txt",
+    "type": "organisation",
+    "text": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": "header",
+    "national_id": "10102835234",
+    "registration_number": "242818",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "date",
+    "text": "27/11/1399",
+    "position": 3,
+    "normalized": "1399/11/27"
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "date",
+    "text": "5/12/99",
+    "position": 3,
+    "normalized": "1399/12/05"
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "amount",
+    "text": "3000 میلیارد ریال",
+    "position": 3,
+    "numeric_value": 3000,
+    "unit": "میلیارد ریال"
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "amount",
+    "text": "4000 میلیارد ریال",
+    "position": 3,
+    "numeric_value": 4000,
+    "unit": "میلیارد ریال"
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "amount",
+    "text": "1000 ریال",
+    "position": 3,
+    "numeric_value": 1000,
+    "unit": "ریال"
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "organisation",
+    "text": "سازمان بورس و اوراق بهادار",
+    "position": 3
+  },
+  {
+    "doc": "doc_11.txt",
+    "type": "date",
+    "text": "1400/01/19",
+    "position": 5,
+    "normalized": "1400/01/19"
+  }
+]

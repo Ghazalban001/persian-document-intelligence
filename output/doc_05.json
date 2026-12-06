@@ -1,0 +1,80 @@
+[
+  {
+    "doc": "doc_05.txt",
+    "type": "organisation",
+    "text": "شرکت نیرو گستران پارمیدا",
+    "position": "header",
+    "national_id": "10380485509",
+    "registration_number": "33371",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "date",
+    "text": "20/10/1401",
+    "position": 3,
+    "normalized": "1401/10/20"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "person",
+    "text": "تصمیمات ذیل اتخاذ شد آقای علی رمضانی خوزستانی",
+    "position": 3,
+    "national_code": "0064478319"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "relationship",
+    "text": "تصمیمات ذیل اتخاذ شد آقای علی رمضانی خوزستانی -> مدیرعامل @ شرکت نیرو گستران پارمیدا",
+    "position": 3,
+    "person_name": "تصمیمات ذیل اتخاذ شد آقای علی رمضانی خوزستانی",
+    "person_national_code": "0064478319",
+    "organisation_name": "شرکت نیرو گستران پارمیدا",
+    "role": "مدیرعامل",
+    "date": "1401/10/20",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "person",
+    "text": "اصلی هییت مدیره و آقای حامد مهذب رحیم زاده",
+    "position": 3,
+    "national_code": "0937902748"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "relationship",
+    "text": "اصلی هییت مدیره و آقای حامد مهذب رحیم زاده -> مرتبط @ شرکت نیرو گستران پارمیدا",
+    "position": 3,
+    "person_name": "اصلی هییت مدیره و آقای حامد مهذب رحیم زاده",
+    "person_national_code": "0937902748",
+    "organisation_name": "شرکت نیرو گستران پارمیدا",
+    "date": "1401/10/20",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "person",
+    "text": "سمت نایب رییس هییت مدیره و آقای علیرضا سرخوش",
+    "position": 3,
+    "national_code": "0942010744"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "relationship",
+    "text": "سمت نایب رییس هییت مدیره و آقای علیرضا سرخوش -> مرتبط @ شرکت نیرو گستران پارمیدا",
+    "position": 3,
+    "person_name": "سمت نایب رییس هییت مدیره و آقای علیرضا سرخوش",
+    "person_national_code": "0942010744",
+    "organisation_name": "شرکت نیرو گستران پارمیدا",
+    "date": "1401/10/20",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_05.txt",
+    "type": "date",
+    "text": "1401/12/10",
+    "position": 5,
+    "normalized": "1401/12/10"
+  }
+]

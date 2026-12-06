@@ -1,0 +1,299 @@
+[
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "23,278,623",
+    "position": "table:1,row:6",
+    "numeric_value": 23278623,
+    "unit": "میلیون ریال",
+    "context": "سرمایه گذاری های کوتاه مدت"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "36,210,144",
+    "position": "table:1,row:11",
+    "numeric_value": 36210144,
+    "unit": "میلیون ریال",
+    "context": "جمع دارایی های جاری"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "15,600",
+    "position": "table:1,row:13",
+    "numeric_value": 15600,
+    "unit": "میلیون ریال",
+    "context": "دریافتنی های بلندمدت"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "8,693,508",
+    "position": "table:1,row:14",
+    "numeric_value": 8693508,
+    "unit": "میلیون ریال",
+    "context": "سرمایه گذاری های بلندمدت"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "9,006,660",
+    "position": "table:1,row:19",
+    "numeric_value": 9006660,
+    "unit": "میلیون ریال",
+    "context": "جمع دارایی های غیرجاری"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "18,944,044",
+    "position": "table:1,row:20",
+    "numeric_value": 18944044,
+    "unit": "میلیون ریال"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "8,000,000",
+    "position": "table:1,row:22",
+    "numeric_value": 8000000,
+    "unit": "میلیون ریال"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "800,000",
+    "position": "table:1,row:23",
+    "numeric_value": 800000,
+    "unit": "میلیون ریال"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "26,272,760",
+    "position": "table:1,row:33",
+    "numeric_value": 26272760,
+    "unit": "میلیون ریال"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "45,216,804",
+    "position": "table:1,row:34",
+    "numeric_value": 45216804,
+    "unit": "میلیون ریال",
+    "context": "جمع دارایی ها"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۰۶/۳۱",
+    "position": "table:2,row:1",
+    "normalized": "1405/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۰۶/۳۱",
+    "position": "table:2,row:1",
+    "normalized": "1404/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۱۲/۲۹",
+    "position": "table:2,row:1",
+    "normalized": "1404/12/29"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "1,876,855",
+    "position": "table:2,row:7",
+    "numeric_value": 1876855,
+    "unit": "میلیون ریال",
+    "context": "سود (زیان) فروش سرمایه گذاری ها"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "5,249,644",
+    "position": "table:2,row:8",
+    "numeric_value": 5249644,
+    "unit": "میلیون ریال",
+    "context": "سود (زیان) تغییر ارزش سرمایه گذاری در اوراق بهادار"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "14,930,262",
+    "position": "table:2,row:15",
+    "numeric_value": 14930262,
+    "unit": "میلیون ریال",
+    "context": "سود (زیان) عملیاتی"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "14,844,914",
+    "position": "table:2,row:20",
+    "numeric_value": 14844914,
+    "unit": "میلیون ریال",
+    "context": "سود (زیان) خالص عملیات در حال تداوم"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "14,844,914",
+    "position": "table:2,row:22",
+    "numeric_value": 14844914,
+    "unit": "میلیون ریال",
+    "context": "سود (زیان) خالص"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "14,844,914",
+    "position": "table:2,row:34",
+    "numeric_value": 14844914,
+    "unit": "میلیون ریال",
+    "context": "سود (زیان) خالص"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "(12,120,000)",
+    "position": "table:2,row:38",
+    "numeric_value": -12120000,
+    "unit": "میلیون ریال",
+    "context": "سود سهام مصوب"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "8,000,000",
+    "position": "table:2,row:47",
+    "numeric_value": 8000000,
+    "unit": "میلیون ریال",
+    "context": "سرمایه"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۰۶/۳۱",
+    "position": "table:3,row:1",
+    "normalized": "1405/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۰۶/۳۱",
+    "position": "table:3,row:3",
+    "normalized": "1404/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۱۲/۲۹",
+    "position": "table:3,row:5",
+    "normalized": "1404/12/29"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۰۶/۳۱",
+    "position": "table:4,row:1",
+    "normalized": "1405/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۰۶/۳۱",
+    "position": "table:4,row:1",
+    "normalized": "1404/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۱۲/۲۹",
+    "position": "table:4,row:1",
+    "normalized": "1404/12/29"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "(87,695)",
+    "position": "table:4,row:10",
+    "numeric_value": -87695,
+    "unit": "میلیون ریال",
+    "context": "جریان خالص ورود (خروج) وجه نقد ناشی از بازده سرمایه گذاری ها و سود پرداختی بابت تامین مالی"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "(6,565)",
+    "position": "table:4,row:21",
+    "numeric_value": -6565,
+    "unit": "میلیون ریال",
+    "context": "جریان خالص ورود (خروج) وجه نقد ناشی از فعالیت های سرمایه گذاری"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "amount",
+    "text": "255,117",
+    "position": "table:4,row:33",
+    "numeric_value": 255117,
+    "unit": "میلیون ریال",
+    "context": "موجودی نقد در پایان دوره"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۰۶/۳۱",
+    "position": "table:5,row:1",
+    "normalized": "1405/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۰۶/۳۱",
+    "position": "table:5,row:3",
+    "normalized": "1404/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۱۲/۲۹",
+    "position": "table:5,row:5",
+    "normalized": "1404/12/29"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۱۲/۲۹",
+    "position": "table:12,row:3",
+    "normalized": "1405/12/29"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۴/۱۲/۲۹",
+    "position": "table:12,row:3",
+    "normalized": "1404/12/29"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۰۶/۳۱",
+    "position": "table:13,row:1",
+    "normalized": "1405/06/31"
+  },
+  {
+    "doc": "doc_03.xls",
+    "type": "date",
+    "text": "۱۴۰۵/۰۶/۳۱",
+    "position": "table:13,row:3",
+    "normalized": "1405/06/31"
+  }
+]

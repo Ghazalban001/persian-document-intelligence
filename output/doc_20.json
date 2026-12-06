@@ -1,0 +1,169 @@
+[
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": "header",
+    "national_id": "10102835234",
+    "registration_number": "242818",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "date",
+    "text": "5/09/1392",
+    "position": 3,
+    "normalized": "1392/09/05"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "date",
+    "text": "17/02/1393",
+    "position": 3,
+    "normalized": "1393/02/17"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "موسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+    "position": 3,
+    "national_id": "10630025764"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "person",
+    "text": "محمد جواد شیخ",
+    "position": 3,
+    "national_code": "0491299230"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "relationship",
+    "text": "محمد جواد شیخ -> مرتبط @ شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": 3,
+    "person_name": "محمد جواد شیخ",
+    "person_national_code": "0491299230",
+    "organisation_name": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "represented_organisation": "موسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+    "date": "1392/09/05",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "شرکت خدمات بازرگانی یارانه مس",
+    "position": 3,
+    "national_id": "10630111418"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "person",
+    "text": "آرمان اسدی",
+    "position": 3,
+    "national_code": "2990637761"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "relationship",
+    "text": "آرمان اسدی -> مدیرعامل @ شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": 3,
+    "person_name": "آرمان اسدی",
+    "person_national_code": "2990637761",
+    "organisation_name": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "represented_organisation": "شرکت خدمات بازرگانی یارانه مس",
+    "role": "مدیرعامل",
+    "date": "1392/09/05",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "شرکت خدمات بازرگانی معادن و فلزات غیر آهنی",
+    "position": 3,
+    "national_id": "10101344606"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "person",
+    "text": "محمود خا قانی",
+    "position": 3,
+    "national_code": "4431448829"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "relationship",
+    "text": "محمود خا قانی -> مرتبط @ شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": 3,
+    "person_name": "محمود خا قانی",
+    "person_national_code": "4431448829",
+    "organisation_name": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "represented_organisation": "شرکت خدمات بازرگانی معادن و فلزات غیر آهنی",
+    "date": "1392/09/05",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "شرکت سرمایه گذاری مس سرچشمه",
+    "position": 3,
+    "national_id": "10860513778"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "person",
+    "text": "فرهاد زمانی",
+    "position": 3,
+    "national_code": "4650360013"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "relationship",
+    "text": "فرهاد زمانی -> مرتبط @ شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": 3,
+    "person_name": "فرهاد زمانی",
+    "person_national_code": "4650360013",
+    "organisation_name": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "represented_organisation": "شرکت سرمایه گذاری مس سرچشمه",
+    "date": "1392/09/05",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس",
+    "position": 3,
+    "national_id": "10630124147"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "person",
+    "text": "منصور سلطانی",
+    "position": 3,
+    "national_code": "0035385121"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "relationship",
+    "text": "منصور سلطانی -> مرتبط @ شرکت سرمایه گذاری آتیه اندیشان مس",
+    "position": 3,
+    "person_name": "منصور سلطانی",
+    "person_national_code": "0035385121",
+    "organisation_name": "شرکت سرمایه گذاری آتیه اندیشان مس",
+    "represented_organisation": "شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس",
+    "date": "1392/09/05",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "organisation",
+    "text": "سازمان بورس و اوراق بهادار",
+    "position": 3
+  },
+  {
+    "doc": "doc_20.txt",
+    "type": "date",
+    "text": "1393/04/16",
+    "position": 5,
+    "normalized": "1393/04/16"
+  }
+]

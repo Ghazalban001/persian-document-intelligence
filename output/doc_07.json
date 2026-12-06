@@ -1,0 +1,81 @@
+[
+  {
+    "doc": "doc_07.txt",
+    "type": "organisation",
+    "text": "شرکت کارگزاری بورس آثل",
+    "position": "header",
+    "national_id": "10101548510",
+    "registration_number": "111128",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "date",
+    "text": "23/10/1394",
+    "position": 3,
+    "normalized": "1394/10/23"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "date",
+    "text": "25/11/94",
+    "position": 3,
+    "normalized": "1394/11/25"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "date",
+    "text": "31/6/94",
+    "position": 3,
+    "normalized": "1394/06/31"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "organisation",
+    "text": "موسسه حسابرسی آرمان راه برد",
+    "position": 3,
+    "national_id": "10100643383"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "relationship",
+    "text": "موسسه حسابرسی آرمان راه برد -> بازرس اصلی @ شرکت کارگزاری بورس آثل",
+    "position": 3,
+    "organisation_name": "شرکت کارگزاری بورس آثل",
+    "related_organisation": "موسسه حسابرسی آرمان راه برد",
+    "role": "بازرس اصلی",
+    "date": "1394/10/23",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "organisation",
+    "text": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی",
+    "position": 3,
+    "national_id": "10103013428"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "relationship",
+    "text": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی -> بازرس علی البدل @ شرکت کارگزاری بورس آثل",
+    "position": 3,
+    "organisation_name": "شرکت کارگزاری بورس آثل",
+    "related_organisation": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی",
+    "role": "بازرس علی البدل",
+    "date": "1394/10/23",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "organisation",
+    "text": "سازمان بورس و اوراق بهادار",
+    "position": 3
+  },
+  {
+    "doc": "doc_07.txt",
+    "type": "date",
+    "text": "1395/02/04",
+    "position": 5,
+    "normalized": "1395/02/04"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "doc": "doc_10.txt",
+    "type": "organisation",
+    "text": "شرکت کارگزاری بورس اثل",
+    "position": "header",
+    "national_id": "10101548510",
+    "registration_number": "111128",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "date",
+    "text": "28/10/92",
+    "position": 3,
+    "normalized": "1392/10/28"
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "date",
+    "text": "31/6/92",
+    "position": 3,
+    "normalized": "1392/06/31"
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "person",
+    "text": "بازرس اصلی و آقای مظفر شفیعی",
+    "position": 3,
+    "national_code": "1260776471"
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "relationship",
+    "text": "بازرس اصلی و آقای مظفر شفیعی -> بازرس علی البدل @ شرکت کارگزاری بورس اثل",
+    "position": 3,
+    "person_name": "بازرس اصلی و آقای مظفر شفیعی",
+    "person_national_code": "1260776471",
+    "organisation_name": "شرکت کارگزاری بورس اثل",
+    "role": "بازرس علی البدل",
+    "date": "1392/10/28",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "organisation",
+    "text": "موسسه حسابرسی هشیار ممیز",
+    "position": 3,
+    "national_id": "10100439645"
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "relationship",
+    "text": "موسسه حسابرسی هشیار ممیز -> بازرس اصلی @ شرکت کارگزاری بورس اثل",
+    "position": 3,
+    "organisation_name": "شرکت کارگزاری بورس اثل",
+    "related_organisation": "موسسه حسابرسی هشیار ممیز",
+    "role": "بازرس اصلی",
+    "date": "1392/10/28",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_10.txt",
+    "type": "date",
+    "text": "1393/04/31",
+    "position": 5,
+    "normalized": "1393/04/31"
+  }
+]

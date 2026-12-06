@@ -1,0 +1,36 @@
+[
+  {
+    "doc": "doc_16.pdf",
+    "type": "organisation",
+    "text": "شرکت گروه پتروشیمی تابان فردا",
+    "position": "header",
+    "symbol": "تابان",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_16.pdf",
+    "type": "date",
+    "text": "1403/05/13",
+    "position": "page:1",
+    "normalized": "1403/05/13"
+  },
+  {
+    "doc": "doc_16.pdf",
+    "type": "person",
+    "text": "امیر قرنلی",
+    "position": "page:1,table_row:2",
+    "national_code": "0074788892"
+  },
+  {
+    "doc": "doc_16.pdf",
+    "type": "relationship",
+    "text": "امیر قرنلی -> مدیرعامل @ شرکت گروه پتروشیمی تابان فردا",
+    "position": "page:1,table_row:2",
+    "person_name": "امیر قرنلی",
+    "person_national_code": "0074788892",
+    "organisation_name": "شرکت گروه پتروشیمی تابان فردا",
+    "role": "مدیرعامل",
+    "date": "1403/05/13",
+    "relationship_type": "person_organisation"
+  }
+]

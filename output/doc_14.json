@@ -1,0 +1,170 @@
+[
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "شرکت تامین سرمایه کاردان",
+    "position": "header",
+    "symbol": "تامین)تکاردان",
+    "is_primary": true
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "date",
+    "text": "1402/11/14",
+    "position": "page:1",
+    "normalized": "1402/11/14"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "date",
+    "text": "1401/02/21",
+    "position": "page:1",
+    "normalized": "1401/02/21"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "بانک سامان",
+    "position": "page:1,table_row:2",
+    "national_id": "10101972093"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "بانک سامان -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:2",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "بانک سامان",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "بانک تجارت",
+    "position": "page:1,table_row:3",
+    "national_id": "10100834460"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "بانک تجارت -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:3",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "بانک تجارت",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "توسعه سرمایه گذاری سامان",
+    "position": "page:1,table_row:4",
+    "national_id": "10102703061"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "توسعه سرمایه گذاری سامان -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:4",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "توسعه سرمایه گذاری سامان",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "سرمایه گذاری و ساختمانی تجارت",
+    "position": "page:1,table_row:5",
+    "national_id": "10101016420"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "person",
+    "text": "حسین بهادری جهرمی",
+    "position": "page:1,table_row:5",
+    "national_code": "0440280011"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "حسین بهادری جهرمی -> عضو هییت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:5",
+    "person_name": "حسین بهادری جهرمی",
+    "person_national_code": "0440280011",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "represented_organisation": "سرمایه گذاری و ساختمانی تجارت",
+    "role": "عضو هییت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "person_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "سرمایه گذاری و ساختمانی تجارت -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:5",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "سرمایه گذاری و ساختمانی تجارت",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "سرمایه گذاری ایرانیان",
+    "position": "page:1,table_row:6",
+    "national_id": "10102454621"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "سرمایه گذاری ایرانیان -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:6",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "سرمایه گذاری ایرانیان",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "اعتبارسنجی حافظ سامان ایرانیان",
+    "position": "page:1,table_row:7",
+    "national_id": "10103455797"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "اعتبارسنجی حافظ سامان ایرانیان -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:7",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "اعتبارسنجی حافظ سامان ایرانیان",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "organisation",
+    "text": "پرداز شگران سامان",
+    "position": "page:1,table_row:8",
+    "national_id": "10320444164"
+  },
+  {
+    "doc": "doc_14.pdf",
+    "type": "relationship",
+    "text": "پرداز شگران سامان -> عضو حقوقی هیئت مدیره @ شرکت تامین سرمایه کاردان",
+    "position": "page:1,table_row:8",
+    "organisation_name": "شرکت تامین سرمایه کاردان",
+    "related_organisation": "پرداز شگران سامان",
+    "role": "عضو حقوقی هیئت مدیره",
+    "date": "1402/11/14",
+    "relationship_type": "organisation_organisation"
+  }
+]
