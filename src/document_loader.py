@@ -164,6 +164,23 @@ def load_pdf(file_path):
 
     return records
 
+
+def load_document(file_path, ocr_enabled: bool = True):
+    """Load any supported corpus document (.txt, .docx, .html/.xls, .pdf)."""
+    from pdf_reader import load_pdf_smart
+
+    file_path = Path(file_path)
+    suffix = file_path.suffix.lower()
+    if suffix == ".txt":
+        return load_txt(file_path)
+    if suffix == ".docx":
+        return load_docx(file_path)
+    if suffix in (".html", ".xls"):
+        return load_html(file_path)
+    if suffix == ".pdf":
+        return load_pdf_smart(file_path, ocr_enabled=ocr_enabled)
+    return []
+
 if __name__ == "__main__":
 
     # Iterate through all TXT files
