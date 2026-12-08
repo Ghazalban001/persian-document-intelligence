@@ -27,3 +27,12 @@ Thumbs.db
 
 # Code Runner temporary file
 tempCodeRunnerFile.py
+
+# Generated SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Standalone subproject (pushed as its own GitHub repo)
+persian-rag-agent/
