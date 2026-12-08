@@ -1,6 +1,6 @@
 # Persian Document Intelligence Pipeline
 
-[![CI](https://github.com/Ghazalban001/data-ai-engineer-assessment/actions/workflows/ci.yml/badge.svg)](https://github.com/Ghazalban001/data-ai-engineer-assessment/actions/workflows/ci.yml)
+[![CI](https://github.com/Ghazalban001/persian-document-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/Ghazalban001/persian-document-intelligence/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite&logoColor=white)
 ![Tesseract OCR](https://img.shields.io/badge/OCR-Tesseract%20(fas%2Beng)-4B8BBE)
